@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Babatunde Awo | Web Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Babatunde Awo, a web developer in training who builds fast, responsive websites and apps with HTML, CSS and JavaScript.">
+  <link rel="canonical" href="https://babatundeawo.github.io/portfolio-website/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1226" media="(prefers-color-scheme: dark)">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'self' mailto:">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Babatunde Awo | Web Developer Portfolio">
+  <meta property="og:description" content="Fast, responsive websites and apps built with HTML, CSS and JavaScript.">
+  <meta property="og:url" content="https://babatundeawo.github.io/portfolio-website/">
+  <meta property="og:image" content="https://babatundeawo.github.io/portfolio-website/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Portfolio">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="theme-init.js"></script>
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Babatunde Awo","url":"https://babatundeawo.github.io/portfolio-website/","jobTitle":"Web Developer","sameAs":["https://github.com/babatundeawo"]}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+
+  <header class="site-header" id="top">
+    <div class="wrap bar">
+      <a class="logo" href="#top" aria-label="Babatunde Awo, back to top">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M12 10l-6 6 6 6M20 10l6 6-6 6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Babatunde Awo</span>
+      </a>
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="actions">
+        <button class="icon-btn" id="theme" type="button" aria-label="Switch colour theme">
+          <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="badge"><span class="dot" aria-hidden="true"></span>Open to learning projects and junior roles</p>
+          <h1 id="hero-title">Hello, I'm Babatunde. I build websites that load fast and work on any phone.</h1>
+          <p class="lead">I'm a web developer in training. I use HTML, CSS and JavaScript to build small, useful apps, and I publish each one on GitHub as I learn.</p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">View projects</a>
+            <a class="btn" href="#contact">Get in touch</a>
+          </div>
+        </div>
+
+        <figure class="editor" aria-label="A live example: the code on the left creates the card on the right">
+          <div class="editor-bar" aria-hidden="true"><i></i><i></i><i></i><span>hello.html</span></div>
+          <div class="editor-body">
+            <pre class="code" aria-hidden="true"><code id="code"></code><span class="caret"></span></pre>
+            <div class="preview" id="preview">
+              <p class="preview-note">Result</p>
+              <div class="preview-card" id="preview-card" hidden>
+                <h2 id="pv-title"></h2>
+                <p id="pv-text"></p>
+                <span class="pv-btn" id="pv-btn"></span>
+              </div>
+            </div>
+          </div>
+          <figcaption class="sr-only">The page you are reading is made the same way: plain HTML, CSS and JavaScript.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="wrap split">
+        <div>
+          <h2 id="about-title">About me</h2>
+        </div>
+        <div class="prose">
+          <p>I'm passionate about web development. I enjoy turning an idea into a page that someone can open on their phone and use straight away.</p>
+          <p>Right now I'm learning by building: a weather app, a to-do list, a quotes generator, a typing speed test and a product filter. Each project teaches me one new skill, and each one is public on GitHub.</p>
+          <p>My goal is to grow into a professional front-end developer who builds clear, accessible and fast products for real people.</p>
+          <dl class="facts">
+            <div><dt>Focus</dt><dd>Front-end development</dd></div>
+            <div><dt>Learning</dt><dd>JavaScript, APIs, Git and GitHub</dd></div>
+            <div><dt>Goal</dt><dd>Junior front-end developer role</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt" aria-labelledby="skills-title">
+      <div class="wrap">
+        <h2 id="skills-title">Skills</h2>
+        <p class="section-lead">What I use today, and how comfortable I am with each.</p>
+        <ul class="skills" id="skills-list">
+          <li class="skill" data-level="85">
+            <div class="skill-head"><span class="skill-name">HTML5</span><span class="skill-level">Strong</span></div>
+            <div class="meter" role="img" aria-label="HTML5 proficiency: strong"><span></span></div>
+            <p>Semantic pages, forms and accessible structure.</p>
+          </li>
+          <li class="skill" data-level="80">
+            <div class="skill-head"><span class="skill-name">CSS3</span><span class="skill-level">Strong</span></div>
+            <div class="meter" role="img" aria-label="CSS3 proficiency: strong"><span></span></div>
+            <p>Flexbox, Grid, responsive layouts and dark mode.</p>
+          </li>
+          <li class="skill" data-level="65">
+            <div class="skill-head"><span class="skill-name">JavaScript</span><span class="skill-level">Growing</span></div>
+            <div class="meter" role="img" aria-label="JavaScript proficiency: growing"><span></span></div>
+            <p>DOM manipulation, events and fetching data from APIs.</p>
+          </li>
+          <li class="skill" data-level="60">
+            <div class="skill-head"><span class="skill-name">Git &amp; GitHub</span><span class="skill-level">Growing</span></div>
+            <div class="meter" role="img" aria-label="Git and GitHub proficiency: growing"><span></span></div>
+            <p>Repositories, commits and publishing sites with GitHub Pages.</p>
+          </li>
+          <li class="skill" data-level="30">
+            <div class="skill-head"><span class="skill-name">React</span><span class="skill-level">Starting</span></div>
+            <div class="meter" role="img" aria-label="React proficiency: starting"><span></span></div>
+            <p>Next on my learning list.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="wrap">
+        <h2 id="projects-title">Projects</h2>
+        <p class="section-lead">Small apps, each built to practise one skill. Filter by technology.</p>
+
+        <div class="filters" role="group" aria-label="Filter projects by technology" id="filters">
+          <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-filter="html" aria-pressed="false">HTML</button>
+          <button type="button" class="chip" data-filter="css" aria-pressed="false">CSS</button>
+          <button type="button" class="chip" data-filter="js" aria-pressed="false">JavaScript</button>
+          <button type="button" class="chip" data-filter="api" aria-pressed="false">API</button>
+        </div>
+
+        <ul class="projects" id="project-list">
+          <li class="project" data-tags="html css js api">
+            <h3>Weather App</h3>
+            <p>Search a city and see live weather from the OpenWeather API.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>API</li></ul>
+            <a class="link" href="https://github.com/babatundeawo" rel="noopener noreferrer" target="_blank">View on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+          </li>
+          <li class="project" data-tags="html css js">
+            <h3>To-Do List</h3>
+            <p>Add tasks, delete them and mark them complete.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <a class="link" href="https://github.com/babatundeawo" rel="noopener noreferrer" target="_blank">View on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+          </li>
+          <li class="project" data-tags="html css js api">
+            <h3>Quotes Generator</h3>
+            <p>Shows a random quote and a refresh button for the next one.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>API</li></ul>
+            <a class="link" href="https://github.com/babatundeawo" rel="noopener noreferrer" target="_blank">View on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+          </li>
+          <li class="project" data-tags="html css js">
+            <h3>Typing Speed Test</h3>
+            <p>Measures how fast you type, in words per minute.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <a class="link" href="https://github.com/babatundeawo" rel="noopener noreferrer" target="_blank">View on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+          </li>
+          <li class="project" data-tags="html css js">
+            <h3>Product Filter</h3>
+            <p>Filter a product list by category and price.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <a class="link" href="https://github.com/babatundeawo" rel="noopener noreferrer" target="_blank">View on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+          </li>
+        </ul>
+        <p class="empty" id="empty" hidden>No projects use that technology yet. Pick another filter.</p>
+      </div>
+    </section>
+
+    <section id="resume" class="section alt" aria-labelledby="resume-title">
+      <div class="wrap resume">
+        <div>
+          <h2 id="resume-title">Resume</h2>
+          <p class="section-lead">A one-page summary of my skills and learning path. The file below is a placeholder until my own resume is ready.</p>
+        </div>
+        <a class="btn primary" href="resume.pdf" download>Download resume (PDF)</a>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="wrap split">
+        <div>
+          <h2 id="contact-title">Contact</h2>
+          <p class="section-lead">Send a message and it opens in your email app, ready to send.</p>
+          <ul class="social">
+            <li><a href="https://github.com/babatundeawo" rel="noopener noreferrer" target="_blank">GitHub<span class="sr-only"> (opens in a new tab)</span></a></li>
+          </ul>
+        </div>
+        <form id="contact-form" class="form" novalidate>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <p class="error" id="name-err" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="email">Your email</label>
+            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
+            <p class="error" id="email-err" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <p class="error" id="message-err" role="alert" hidden></p>
+          </div>
+          <button class="btn primary" type="submit">Send message</button>
+          <p class="status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <p>&copy; <span id="year">2026</span> Babatunde Awo. Built with HTML, CSS and JavaScript.</p>
+      <p><a href="https://github.com/babatundeawo" rel="noopener noreferrer" target="_blank">GitHub<span class="sr-only"> (opens in a new tab)</span></a></p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span id="toast-text"></span>
+    <button type="button" id="toast-action" class="toast-btn"></button>
+    <button type="button" id="toast-close" class="toast-btn" aria-label="Dismiss">Dismiss</button>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
