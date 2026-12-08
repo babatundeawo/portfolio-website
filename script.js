@@ -130,7 +130,7 @@
   });
 
   /* ---------- Contact form (opens the visitor's email app) ---------- */
-  var OWNER_EMAIL = ""; /* Add your email address between the quotes to turn the form on. */
+  var OWNER_EMAIL = "babatundeawoyemi91@gmail.com"; /* Add your email address between the quotes to turn the form on. */
   var form = $("contact-form");
   var status = $("form-status");
   var fields = [
